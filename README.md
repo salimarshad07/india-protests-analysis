@@ -1,4 +1,5 @@
 # India Protests Analysis (1947–2026)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21195454.svg)](https://doi.org/10.5281/zenodo.21195454)
 ### The Data Desk | *Facts. Context. Nothing else.*
 
 **"Two Clocks at Jantar Mantar: What 50 Years of Indian Protests Say About Wangchuk's Fast"**
